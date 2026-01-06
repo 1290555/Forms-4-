@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Form Example</title>
+</head>
+
+<body style="font-family: Arial; margin: 30px;">
+
+  <h2>Registration Form</h2>
+
+  <form>
+    <p>
+      Name: <input type="text" name="name" placeholder="Enter your full name" required>
+    </p>
+    <br>
+    <p>
+      Email: <input type="email" name="email" placeholder="abc@Example.com" required>
+    </p>
+    <br>
+    <p>
+      Phone: <input type="number" name="phone" placeholder="Enter your phone number" required>
+    </p>
+    <br>
+    <p>
+      Select your country:
+      <select name="country" id="country" required>
+        <option value="">-- Select a Country --</option>
+        <option value="pakistan">Pakistan</option>
+        <option value="india">India</option>
+        <option value="usa">United States</option>
+        <option value="uk">United Kingdom</option>
+        <option value="canada">Canada</option>
+      </select>
+      <br>
+    </p>
+    <br>
+    <p>
+      Image Upload:
+      <input type="file" name="image" id="image" accept="image/*" >
+    </p>
+    <br>
+    Select your gender:
+    <p>
+      <input type="radio" name="gender" id="male" value="male" required> Male
+      <input type="radio" name="gender" id="female" value="female" required> Female
+      <input type="radio" name="gender" id="other" value="other" required> Other
+      <br>
+    </p>
+    <br>
+    <p>
+      Hobbies:<br>
+      <input type="checkbox" name="hobbies" value="reading"> Reading<br>
+      <input type="checkbox" name="hobbies" value="traveling"> Traveling<br>
+      <input type="checkbox" name="hobbies" value="gaming"> Gaming<br>
+      <input type="checkbox" name="hobbies" value="music"> Listening to Music<br>
+    </p>
+    <br>
+    <p>
+      <textarea name="comments" id="comments" rows="5" cols="50"
+        placeholder="Enter your comment here..."></textarea><br>
+    </p>
+    <br>
+    <p>
+      <input type="reset" value="Reset">
+    </p>
+    <input type="submit">
+  </form>
+
+
+</body>
+
+</html>
